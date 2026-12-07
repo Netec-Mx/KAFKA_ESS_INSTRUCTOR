@@ -1,0 +1,15 @@
+# HTTP Bridge de Strimzi contra el listener interno del clúster "pagos".
+apiVersion: kafka.strimzi.io/v1
+kind: KafkaBridge
+metadata:
+  name: puente
+  namespace: kafka
+spec:
+  replicas: 1
+  bootstrapServers: pagos-kafka-bootstrap:9092
+  http:
+    port: 8080
+  producer:
+    config:
+      # Un topic que no existe da error a los 5 s y no a los 60.
+      max.block.ms: 5000

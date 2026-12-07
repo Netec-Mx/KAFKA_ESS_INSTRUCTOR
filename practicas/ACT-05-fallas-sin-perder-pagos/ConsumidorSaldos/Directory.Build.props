@@ -1,0 +1,7 @@
+<Project>
+  <Import Project="../../../src/Directory.Build.props" />
+  <PropertyGroup>
+    <!-- Una advertencia del código del alumno se muestra, pero no detiene la compilación. -->
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+  </PropertyGroup>
+</Project>

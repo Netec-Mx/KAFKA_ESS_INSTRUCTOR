@@ -1,0 +1,11 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <!-- La auditoría consulta nuget.org en cada restauración y sin red es un error. -->
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+</Project>

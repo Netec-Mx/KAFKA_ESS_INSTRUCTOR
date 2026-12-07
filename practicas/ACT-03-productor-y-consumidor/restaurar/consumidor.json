@@ -1,0 +1,11 @@
+{
+  "Kafka": {
+    "bootstrap.servers": "127.0.0.1:32100",
+    "group.id": "procesador-pagos",
+    "auto.offset.reset": "earliest",
+    "enable.auto.commit": "true"
+  },
+  "Aplicacion": {
+    "Topic": "pagos-act03"
+  }
+}

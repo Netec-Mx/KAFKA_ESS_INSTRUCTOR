@@ -1,0 +1,18 @@
+# Un solo nodo Kafka que cumple los roles de controlador y broker.
+apiVersion: kafka.strimzi.io/v1
+kind: KafkaNodePool
+metadata:
+  name: nodo
+  namespace: kafka
+  labels:
+    strimzi.io/cluster: pagos
+spec:
+  replicas: 1
+  roles:
+    - controller
+    - broker
+  storage:
+    type: persistent-claim
+    size: 1Gi
+    class: standard
+    deleteClaim: false

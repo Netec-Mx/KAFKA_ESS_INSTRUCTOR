@@ -1,0 +1,16 @@
+# Lo que genera el curso y no se versiona.
+# bin/ y obj/ de los proyectos .NET. La carpeta bin/ de la raíz tiene los scripts y sí va.
+bin/
+!/bin/
+obj/
+TestResults/
+# Las aplicaciones compiladas y la CLI de Kafka.
+/apps/
+/tools/
+# Los archivos de trabajo de las prácticas.
+mi-*
+credenciales/
+.vs/
+.vscode/
+.DS_Store
+*.log

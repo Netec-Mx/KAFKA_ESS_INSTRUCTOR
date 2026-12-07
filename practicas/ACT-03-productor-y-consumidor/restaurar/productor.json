@@ -1,0 +1,13 @@
+{
+  "Kafka": {
+    "bootstrap.servers": "127.0.0.1:32100",
+    "enable.idempotence": "true",
+    "partitioner": "murmur2_random",
+    "message.timeout.ms": "30000"
+  },
+  "Aplicacion": {
+    "Topic": "pagos-act03",
+    "Cuentas": ["CTA-1001", "CTA-1002", "CTA-1010"],
+    "Cantidad": "9"
+  }
+}

@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\src\Pagos.Contrato\Pagos.Contrato.csproj" />
+    <ProjectReference Include="..\..\..\src\Pagos.Kafka\Pagos.Kafka.csproj" />
+  </ItemGroup>
+
+  <!-- Procesador.cs lo crea preparar.sh. Mientras no exista, la solución compila con la versión inicial. -->
+  <ItemGroup Condition="!Exists('Procesador.cs')">
+    <Compile Include="..\plantillas\Procesador.cs" Link="Procesador.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="appsettings.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

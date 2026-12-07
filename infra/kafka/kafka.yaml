@@ -1,0 +1,36 @@
+# Clúster Kafka "pagos" en KRaft, sin Entity Operator.
+# Listener interno plano en 9092 para el Bridge.
+# Listener "externo" nodeport sin TLS ni autenticación, anunciado en 127.0.0.1.
+apiVersion: kafka.strimzi.io/v1
+kind: Kafka
+metadata:
+  name: pagos
+  namespace: kafka
+spec:
+  kafka:
+    version: 4.2.1
+    listeners:
+      - name: interno
+        port: 9092
+        type: internal
+        tls: false
+      - name: externo
+        port: 9094
+        type: nodeport
+        tls: false
+        configuration:
+          bootstrap:
+            nodePort: 32100
+          brokers:
+            - broker: 0
+              nodePort: 32101
+              advertisedHost: 127.0.0.1
+              advertisedPort: 32101
+    config:
+      offsets.topic.replication.factor: 1
+      transaction.state.log.replication.factor: 1
+      transaction.state.log.min.isr: 1
+      default.replication.factor: 1
+      min.insync.replicas: 1
+      # Un topic mal escrito da error en lugar de crearse solo.
+      auto.create.topics.enable: false

@@ -1,0 +1,17 @@
+# Service NodePort propio que expone el Bridge en el puerto 32180 del nodo.
+apiVersion: v1
+kind: Service
+metadata:
+  name: puente-nodeport
+  namespace: kafka
+spec:
+  type: NodePort
+  selector:
+    strimzi.io/cluster: puente
+    strimzi.io/kind: KafkaBridge
+  ports:
+    - name: http
+      port: 8080
+      targetPort: 8080
+      nodePort: 32180
+      protocol: TCP

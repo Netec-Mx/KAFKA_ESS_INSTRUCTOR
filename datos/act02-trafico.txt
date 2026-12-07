@@ -1,0 +1,4 @@
+Escenario de tráfico de pagos
+
+Pagos por segundo en hora pico, 4500.
+Tamaño medio de un pago, 850 bytes.

@@ -1,0 +1,15 @@
+{
+  "Kafka": {
+    "bootstrap.servers": "127.0.0.1:32100",
+    "group.id": "saldos-act05",
+    "auto.offset.reset": "earliest",
+    "enable.auto.commit": "false",
+    "session.timeout.ms": "10000"
+  },
+  "Aplicacion": {
+    "Topic": "pagos-act05",
+    "TopicErrores": "pagos-act05-errores",
+    "ConfirmarCada": "5",
+    "DemoraMs": "300"
+  }
+}

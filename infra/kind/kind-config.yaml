@@ -1,0 +1,24 @@
+# Clúster kind "pagos" del curso. Un solo nodo control-plane con la imagen fijada.
+# Los puertos se publican solo en 127.0.0.1.
+#   32100 bootstrap de Kafka
+#   32101 broker 0 de Kafka
+#   32180 HTTP Bridge
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+name: pagos
+nodes:
+  - role: control-plane
+    image: kindest/node:v1.34.8@sha256:02722c2dedddcfc00febf5d27fbeb9b7b2c14294c82109ff4a85d89ac9ba3256
+    extraPortMappings:
+      - containerPort: 32100
+        hostPort: 32100
+        listenAddress: "127.0.0.1"
+        protocol: TCP
+      - containerPort: 32101
+        hostPort: 32101
+        listenAddress: "127.0.0.1"
+        protocol: TCP
+      - containerPort: 32180
+        hostPort: 32180
+        listenAddress: "127.0.0.1"
+        protocol: TCP

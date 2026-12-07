@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="../practicas/ACT-05-fallas-sin-perder-pagos/ConsumidorSaldos/ConsumidorSaldos.csproj" />
+  <Project Path="Pagos.Consumidor/Pagos.Consumidor.csproj" />
+  <Project Path="Pagos.Contrato.Pruebas/Pagos.Contrato.Pruebas.csproj" />
+  <Project Path="Pagos.Contrato/Pagos.Contrato.csproj" />
+  <Project Path="Pagos.Kafka.Pruebas/Pagos.Kafka.Pruebas.csproj" />
+  <Project Path="Pagos.Kafka/Pagos.Kafka.csproj" />
+  <Project Path="Pagos.Productor/Pagos.Productor.csproj" />
+  <Project Path="Pagos.Saldos.Pruebas/Pagos.Saldos.Pruebas.csproj" />
+</Solution>

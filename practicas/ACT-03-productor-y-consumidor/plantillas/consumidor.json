@@ -1,0 +1,11 @@
+{
+  "Kafka": {
+    "bootstrap.servers": "COMPLETAR",
+    "group.id": "COMPLETAR",
+    "auto.offset.reset": "earliest",
+    "enable.auto.commit": "true"
+  },
+  "Aplicacion": {
+    "Topic": "pagos-act03"
+  }
+}
