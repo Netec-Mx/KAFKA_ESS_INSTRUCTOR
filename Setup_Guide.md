@@ -82,7 +82,7 @@ No se necesitan python3 ni jq.
 
 | Recurso o servicio | Licencia o suscripción | Cuenta o rol requerido | Permiso mínimo | Responsable de habilitación |
 |---|---|---|---|---|
-| Docker Desktop | Docker Desktop es gratuito para empresas con menos de 250 empleados y menos de 10 millones de dólares de ingresos anuales. Sobre ese umbral requiere una suscripción de pago, que debe proveer el cliente o Netec. Fuente https://docs.docker.com/subscription/desktop-license/ | Cuenta de Docker con suscripción, si la empresa la requiere | Administrador local para instalar | Cliente o Netec |
+| Docker Desktop | Docker Desktop es gratuito para empresas con menos de 250 empleados y menos de 10 millones de dólares de ingresos anuales. Sobre ese umbral requiere una suscripción de pago, que debe proveer el cliente o Netec. Fuente https://docs.docker.com/subscription-billing/desktop-license/ | Cuenta de Docker con suscripción, si la empresa la requiere | Administrador local para instalar | Cliente o Netec |
 | Instalación de Java y .NET | No aplica | Usuario de la máquina | Git Bash abierto como administrador | Netec |
 | Clúster Kafka del curso | No aplica | Ninguna | Ninguno, el listener no usa TLS ni autenticación | No aplica |
 
