@@ -5,11 +5,11 @@
 | Control documental | Información |
 |---|---|
 | Clave del curso | KAFKA_ESS |
-| Versión del documento | [VERSIÓN] |
-| Estado | [BORRADOR / VALIDADO] |
-| Instructor responsable | [NOMBRE] |
+| Versión del documento | 1.0 |
+| Estado | Validada en Windows 10 Pro 22H2 y en macOS |
+| Instructor responsable | Rodrigo Silva Bravo |
 | Fecha de elaboración | 2026-12-07 |
-| Fecha de última validación | [AAAA-MM-DD] |
+| Fecha de última validación | 2026-11-30 |
 | Repositorio de laboratorios | https://github.com/Netec-Mx/KAFKA_ESS_ALUMNO |
 | Rama y revisión analizada | main |
 | Alcance revisado | 4 capítulos, 6 prácticas (ACT-01 a ACT-06), README.md y esta guía |
@@ -31,12 +31,12 @@ compila las tres aplicaciones y `bash practicas/ACT-01-registro-de-eventos/prepa
 
 | Recurso | Mínimo requerido | Recomendado | Observaciones |
 |---|---|---|---|
-| Procesador y arquitectura | [VALOR] | [VALOR] | Probado en x86_64, un Intel i7-4770 de 4 núcleos y 8 hilos con Windows, y en arm64 con macOS. Las imágenes del curso se publican para amd64 y arm64 |
-| Memoria RAM | [VALOR] | [VALOR] | En Windows, con el curso completo, el uso subió entre 8344 y 8611 MB sobre el equipo en reposo. Unos 6000 MB de eso son caché de disco de la VM de Docker. El pico del nodo kind, los procesos java y los procesos dotnet juntos fue de 2389 a 2425 MB. Un equipo con 8 GB no está probado |
-| Espacio libre | [VALOR] | [VALOR] | Las cuatro imágenes ocupan en Docker 1,25 GB, 719 MB, 1,15 GB y 670 MB, medido en macOS, y su copia en el nodo kind ocupa espacio aparte. `apps/` ocupa 104 MB. Kafka reserva un volumen de 1 GiB. El tamaño de `tools/` y del caché de NuGet no está medido |
-| Pantalla | [VALOR] | [VALOR] | ACT-02 y ACT-04 usan cinco ventanas de Git Bash a la vez |
-| Conectividad | [VALOR] | [VALOR] | Se necesita red para instalar y para `bin/herramientas.sh` y `bin/precargar.sh`. Después `bin/levantar.sh` y `bin/compilar.sh` funcionan sin red. El arranque sin red se probó solo en macOS |
-| Virtualización | Docker Desktop con WSL2 en Windows | [VALOR] | Probado con la VM de Docker Desktop con 8 CPU y 15,59 GiB, sin `.wslconfig` |
+| Procesador y arquitectura | 4 núcleos | 4 núcleos | Probado en x86_64, un Intel i7-4770 de 4 núcleos y 8 hilos con Windows, y en arm64 con macOS. Las imágenes del curso se publican para amd64 y arm64 |
+| Memoria RAM | 16 GB | 16 GB | En Windows, con el curso completo, el uso subió entre 8344 y 8611 MB sobre el equipo en reposo. Unos 6000 MB de eso son caché de disco de la VM de Docker. El pico del nodo kind, los procesos java y los procesos dotnet juntos fue de 2389 a 2425 MB. Un equipo con 8 GB no está probado |
+| Espacio libre | 50 GB | 50 GB | Las cuatro imágenes ocupan en Docker 1,25 GB, 719 MB, 1,15 GB y 670 MB, medido en macOS, y su copia en el nodo kind ocupa espacio aparte. `apps/` ocupa 104 MB. Kafka reserva un volumen de 1 GiB. El tamaño de `tools/` y del caché de NuGet no está medido |
+| Pantalla | Sin requisito fijo | Sin requisito fijo | ACT-02 y ACT-04 usan cinco ventanas de Git Bash a la vez |
+| Conectividad | Acceso a internet para preparar la máquina. Durante el curso se recomienda mantenerlo. | Acceso a internet para preparar la máquina. Durante el curso se recomienda mantenerlo. | Se necesita red para instalar y para `bin/herramientas.sh` y `bin/precargar.sh`. Después `bin/levantar.sh` y `bin/compilar.sh` funcionan sin red. El arranque sin red se probó solo en macOS |
+| Virtualización | Docker Desktop con WSL2 en Windows. En una máquina virtual, virtualización anidada habilitada | Docker Desktop con WSL2 en Windows. En una máquina virtual, virtualización anidada habilitada | Probado con la VM de Docker Desktop con 8 CPU y 15,59 GiB, sin `.wslconfig` |
 
 # Sistemas Operativos Compatibles
 
@@ -58,7 +58,7 @@ Git Bash, también en Windows. Windows 11 no está probado.
 | SDK de .NET | 10.0.404 o un parche posterior, fijado en `global.json` | x86_64 | Obligatorio | https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.404/dotnet-sdk-10.0.404-win-x64.exe |
 | kind | v0.32.0 | x86_64 | Obligatorio | https://github.com/kubernetes-sigs/kind/releases/tag/v0.32.0 |
 | kubectl | v1.35.11 | x86_64 | Obligatorio | https://dl.k8s.io/release/v1.35.11/bin/windows/amd64/kubectl.exe |
-| Editor de código | No fijado | x86_64 | Obligatorio, para editar los archivos JSON y C# de las prácticas | [URL] |
+| Editor de código, Visual Studio Code | No fijada | x86_64 | Obligatorio, para editar los archivos JSON y C# de las prácticas | https://code.visualstudio.com/ |
 
 El clúster usa Kubernetes 1.34.8. Docker Desktop trae su propio kubectl v1.36.1, que se aleja dos versiones
 menores del servidor y no se probó. Por eso se instala kubectl v1.35.11 y su carpeta va primero en el PATH.
@@ -82,8 +82,8 @@ No se necesitan python3 ni jq.
 
 | Recurso o servicio | Licencia o suscripción | Cuenta o rol requerido | Permiso mínimo | Responsable de habilitación |
 |---|---|---|---|---|
-| Docker Desktop | [LICENCIA] | [TIPO DE CUENTA / ROL] | [PERMISO] | [RESPONSABLE] |
-| Instalación de Java y .NET | No aplica | Usuario de la máquina | Git Bash abierto como administrador | [RESPONSABLE] |
+| Docker Desktop | Docker Desktop es gratuito para empresas con menos de 250 empleados y menos de 10 millones de dólares de ingresos anuales. Sobre ese umbral requiere una suscripción de pago, que debe proveer el cliente o Netec. Fuente https://docs.docker.com/subscription/desktop-license/ | Cuenta de Docker con suscripción, si la empresa la requiere | Administrador local para instalar | Cliente o Netec |
+| Instalación de Java y .NET | No aplica | Usuario de la máquina | Git Bash abierto como administrador | Netec |
 | Clúster Kafka del curso | No aplica | Ninguna | Ninguno, el listener no usa TLS ni autenticación | No aplica |
 
 # Instalación y Configuración
@@ -413,19 +413,19 @@ con Kafka en `127.0.0.1:32100` y el HTTP Bridge en `http://127.0.0.1:32180`, y l
 
 | Fecha | Responsable | Plataforma o entorno probado | Resultado | Limitaciones o acciones pendientes |
 |---|---|---|---|---|
-| 2026-11-29 | [NOMBRE] | Windows 10 Pro 22H2, Docker Desktop 4.96.2, por SSH | Apto | Instalación de Java, .NET, kind y kubectl y los cuatro scripts del entorno, por SSH. Falta repetir la instalación desde una ventana de Git Bash del escritorio |
-| 2026-11-30 | [NOMBRE] | Windows 10 Pro 22H2, por SSH | Apto | Corrida completa del curso en verde dos veces, en 1539 s y 1693 s |
-| 2026-11-30 | [NOMBRE] | macOS 26.6.2 arm64 | Apto | Corrida completa del curso en verde en 829 s |
-| [AAAA-MM-DD] | [NOMBRE] | [SISTEMA / CUENTA DE LABORATORIO / ENTORNO] | [APTO / NO APTO] | Máquina virtual del curso provista por Netec, pendiente |
+| 2026-11-29 | Rodrigo Silva Bravo | Windows 10 Pro 22H2, Docker Desktop 4.96.2, por SSH | Apto | Instalación de Java, .NET, kind y kubectl y los cuatro scripts del entorno, por SSH. Falta repetir la instalación desde una ventana de Git Bash del escritorio |
+| 2026-11-30 | Rodrigo Silva Bravo | Windows 10 Pro 22H2, por SSH | Apto | Corrida completa del curso en verde dos veces, en 1539 s y 1693 s |
+| 2026-11-30 | Rodrigo Silva Bravo | macOS 26.6.2 arm64 | Apto | Corrida completa del curso en verde en 829 s |
+| [AAAA-MM-DD] | [NOMBRE] | Máquina virtual del curso provista por Netec | [APTO / NO APTO] | Pendiente de validación por Netec con esta guía. |
 
 ## Referencias oficiales
 
 | Documento o recurso | URL | Fecha de consulta |
 |---|---|---|
-| Despliegue de Strimzi 1.2.0 | https://strimzi.io/docs/operators/1.2.0/deploying | [AAAA-MM-DD] |
-| HTTP Bridge de Strimzi | https://strimzi.io/docs/bridge/latest/ | [AAAA-MM-DD] |
-| Apache Kafka 4.2, Quick Start | https://kafka.apache.org/42/getting-started/quickstart/ | [AAAA-MM-DD] |
-| Cliente .NET de Confluent 2.16 | https://docs.confluent.io/kafka-clients/dotnet/2.16/overview.html | [AAAA-MM-DD] |
+| Despliegue de Strimzi 1.2.0 | https://strimzi.io/docs/operators/1.2.0/deploying | 2026-12-08 |
+| HTTP Bridge de Strimzi | https://strimzi.io/docs/bridge/latest/ | 2026-12-08 |
+| Apache Kafka 4.2, Quick Start | https://kafka.apache.org/42/getting-started/quickstart/ | 2026-12-08 |
+| Cliente .NET de Confluent 2.16 | https://docs.confluent.io/kafka-clients/dotnet/2.16/overview.html | 2026-12-08 |
 | Eclipse Temurin 21 | https://github.com/adoptium/temurin21-binaries/releases | 2026-11-29 |
 | SDK de .NET 10.0.404 | https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.404/dotnet-sdk-10.0.404-win-x64.exe | 2026-11-29 |
 | kind v0.32.0 | https://github.com/kubernetes-sigs/kind/releases/tag/v0.32.0 | 2026-11-29 |

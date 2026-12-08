@@ -9,6 +9,7 @@ El participante recibe un productor C#/.NET y un consumidor C#/.NET preparados. 
 - **Entregable.** Configuración de ambos clientes, salidas de ejecución y de la CLI y una explicación de cada propiedad revisada.
 
 ## Objetivo Visual 
+![Diagrama de la práctica 3. El productor .NET publica pagos en pagos-act03 y pagos-act03-acks, y el consumidor .NET del grupo procesador-pagos los procesa](images/practica03.png)
 
 ## Duración aproximada:
 - 50 minutos.

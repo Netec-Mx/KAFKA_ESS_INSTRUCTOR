@@ -9,6 +9,7 @@ El participante crea un topic de pagos, publica una serie de eventos con el prod
 - **Entregable.** Bitácora con las predicciones previas, las salidas de la CLI y una explicación de tres diferencias entre Kafka y una cola tradicional basadas en lo observado.
 
 ## Objetivo Visual 
+![Diagrama de la práctica 1. Un productor de consola publica en el topic pagos-act01 y tres consumidores de consola, de los grupos contabilidad, antifraude y auditoria, leen los mismos eventos](images/practica01.png)
 
 ## Duración aproximada:
 - 45 minutos.

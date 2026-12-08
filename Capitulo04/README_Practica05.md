@@ -9,6 +9,7 @@ Con la confirmación automática de offsets desactivada, el participante interru
 - **Entregable.** Registro de los eventos procesados antes y después de la falla, comparación entre ambos modos de confirmación, el ajuste aplicado al procesamiento y las salidas de la CLI del topic principal y del topic de errores.
 
 ## Objetivo Visual 
+![Diagrama de la práctica 5. El consumidor .NET de saldos lee pagos-act05, aplica cada pago una vez en mi-saldos.json y envía los eventos inválidos a pagos-act05-errores](images/practica05.png)
 
 ## Duración aproximada:
 - 63 minutos.

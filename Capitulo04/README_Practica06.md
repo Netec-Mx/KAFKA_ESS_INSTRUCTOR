@@ -9,6 +9,7 @@ Un sistema de pagos legado, simulado con un script que solo puede hacer llamadas
 - **Entregable.** Llamadas HTTP utilizadas, salidas de la CLI y del consumidor y una explicación breve del recorrido.
 
 ## Objetivo Visual 
+![Diagrama de la práctica 6. El sistema legado publica por HTTP en el HTTP Bridge, que escribe en pagos-act06, y el consumidor .NET de saldos procesa esos pagos junto con los del productor .NET](images/practica06.png)
 
 ## Duración aproximada:
 - 25 minutos.

@@ -10,6 +10,7 @@ El participante levanta dos y luego tres instancias del consumidor .NET en el mi
 - **Entregable.** Registro de asignaciones por escenario, explicación de auto.offset.reset y hoja breve con throughput pico, capacidades asumidas por partición, cálculo del mínimo de particiones y justificación del paralelismo requerido.
 
 ## Objetivo Visual 
+![Diagrama de la práctica 4. Un productor .NET publica sin parar en pagos-act04 y los consumidores .NET del grupo liquidacion-act04 se reparten las particiones, junto a los grupos earliest y latest](images/practica04.png)
 
 ## Duración aproximada:
 - 44 minutos.

@@ -9,6 +9,7 @@ El participante crea un topic de pagos con tres particiones y publica eventos co
 - **Entregable.** Tabla de predicciones por cuenta y partición, registro de asignaciones, medición del lag, evidencia de reposicionamiento y cálculo del throughput pico para un escenario de tráfico dado.
 
 ## Objetivo Visual 
+![Diagrama de la práctica 2. Productores de consola con clave y sin clave publican en pagos-act02 y pagos-act02-sin-clave, el grupo liquidacion reparte las particiones entre cuatro consumidores y el grupo lectura-act02 muestra la partición](images/practica02.png)
 
 ## Duración aproximada:
 - 67 minutos.
