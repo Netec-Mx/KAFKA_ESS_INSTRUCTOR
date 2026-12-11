@@ -15,6 +15,7 @@ El participante recibe un productor C#/.NET y un consumidor C#/.NET preparados. 
 - 50 minutos.
 
 ## Tabla de ayuda:
+
 | Dato | Valor |
 | --- | --- |
 | Código de la práctica | ACT-03 |

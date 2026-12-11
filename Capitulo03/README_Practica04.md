@@ -16,6 +16,7 @@ El participante levanta dos y luego tres instancias del consumidor .NET en el mi
 - 44 minutos.
 
 ## Tabla de ayuda:
+
 | Dato | Valor |
 | --- | --- |
 | Código de la práctica | ACT-04 |

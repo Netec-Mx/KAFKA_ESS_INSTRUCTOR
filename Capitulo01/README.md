@@ -15,6 +15,7 @@ El participante crea un topic de pagos, publica una serie de eventos con el prod
 - 45 minutos.
 
 ## Tabla de ayuda:
+
 | Dato | Valor |
 | --- | --- |
 | Código de la práctica | ACT-01 |

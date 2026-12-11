@@ -15,6 +15,7 @@ Con la confirmación automática de offsets desactivada, el participante interru
 - 63 minutos.
 
 ## Tabla de ayuda:
+
 | Dato | Valor |
 | --- | --- |
 | Código de la práctica | ACT-05 |

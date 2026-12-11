@@ -15,6 +15,7 @@ Un sistema de pagos legado, simulado con un script que solo puede hacer llamadas
 - 25 minutos.
 
 ## Tabla de ayuda:
+
 | Dato | Valor |
 | --- | --- |
 | Código de la práctica | ACT-06 |

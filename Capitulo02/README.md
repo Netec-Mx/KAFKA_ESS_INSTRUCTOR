@@ -15,6 +15,7 @@ El participante crea un topic de pagos con tres particiones y publica eventos co
 - 67 minutos.
 
 ## Tabla de ayuda:
+
 | Dato | Valor |
 | --- | --- |
 | Código de la práctica | ACT-02 |
